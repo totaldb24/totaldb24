@@ -21,7 +21,9 @@
 - **사업자 세부 전용관:** [010 사업자 휴대폰DB](https://totaldb24.com/mobile-business-db/) · [스마트스토어 셀러DB](https://totaldb24.com/smartstore-db/) · [신설법인 DB](https://totaldb24.com/new-corp-db/) · [인허가 개업DB](https://totaldb24.com/license-open-db/)
 - **퍼미션·CPA 전용관:** [경정청구 세무DB](https://totaldb24.com/tax-refund-db/) · [신차 장기렌트 DB](https://totaldb24.com/auto-lease-db/) · [병원 CPA DB](https://totaldb24.com/hospital-cpa-db/)
 - **신뢰·정책 아카이브:** [합법 DB 검증 백서](https://totaldb24.com/guide/) · [주간 DB 정제 현황](https://totaldb24.com/notice/) · [파트너 도입사례](https://totaldb24.com/cases/) · [이용약관](https://totaldb24.com/terms/) · [개인정보처리방침](https://totaldb24.com/privacy/)
-
+- [PRLog — TotalDB24 Expands Automated NTS Tax-Status Verification Across 8.14M South Korean B2B Records](https://www.prlog.org/13186129-totaldb24-expands-automated-nts-tax-status-verification-across-8-14m-south-korean-b2b-records.html)
+- [IssueWire — Seoul-Based TotalDB24 Launches Tri-Weekly Live Masked Sample Sheets and 19 Industry Hubs](https://www.issuewire.com/seoul-based-totaldb24-launches-tri-weekly-live-masked-sample-sheets-and-19-industry-hubs-for-b2b-data-1883014670324283)
+- 
 ## 공인 법령 및 데이터 참고 기준
 - 공공데이터포털: [https://www.data.go.kr/](https://www.data.go.kr/)
 - 국가법령정보센터 정보통신망법 제50조: [법령 원문 보기](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029563507)
